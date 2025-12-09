@@ -71,19 +71,14 @@ body {
 }
 
 .foto-perfil {
-   width: 350px;
-   height: 350px;
-   box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
-   border-radius: 50%;
-   border: 4px solid var(--vidro);
-   animation: flutuar 5s ease-in-out infinite alternate;
-}
-
-.foto-perfil img {
-    width: 100%; /* Preenche a largura do contêiner */
-    height: 100%; /* Preenche a altura do contêiner */
-    object-fit: cover; /* Mantém a proporção e preenche */
-    border-radius: 50%; /* Garante que a imagem seja um círculo */
+  width: 350px;
+  height: 350px;
+  box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+  border-radius: 50%;
+  border: 4px solid var(--vidro);
+  animation: flutuar 5s ease-in-out infinite alternate;
+  object-fit: cover;
+  object-position: center 10%; 
 }
 
 h1 {
@@ -111,7 +106,7 @@ h1 {
 
 .sobre-caixa {
    padding: 2rem;
-   max-width: 800px;
+   max-width: 900px;
    margin: 0 auto;
    border-radius: 16px;
    border: 1px solid var(--vidro);
