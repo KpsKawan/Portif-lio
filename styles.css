@@ -79,6 +79,13 @@ body {
    animation: flutuar 5s ease-in-out infinite alternate;
 }
 
+.foto-perfil img {
+    width: 100%; /* Preenche a largura do contêiner */
+    height: 100%; /* Preenche a altura do contêiner */
+    object-fit: cover; /* Mantém a proporção e preenche */
+    border-radius: 50%; /* Garante que a imagem seja um círculo */
+}
+
 h1 {
    font-size: 3.5rem;
    color: var(--primaria);
