@@ -1,11 +1,15 @@
+Aqui está, no mesmo formato do seu código, já com todas as atualizações — é só copiar e colar por cima do index.html antigo:
+
+html
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Kawan Pedro — Analista de BI Júnior | SQL, Power BI, DAX e Python. Estagiário de Suporte a BI na FiberHome, em São Paulo.">
     <link rel="stylesheet" href="styles.css">
-    <title>Meu Portifolio</title>
+    <title>Meu Portfólio | Kawan Pedro — Analista de BI Júnior</title>
 </head>
 
 <body>
@@ -18,6 +22,12 @@
                 <a href="#sobre" class="menu-link">Sobre</a>
             </li>
             <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#habilidades" class="menu-link">Habilidades</a>
+            </li>
+            <li>
                 <a href="#contatos" class="menu-link">Contatos</a>
             </li>
         </ul>
@@ -27,16 +37,102 @@
         <img src="img/imagem logo redimensionada.jpg" alt="Foto de Kawan Pedro"
             class="foto-perfil">
         <h1>Kawan Pedro</h1>
-        <p class="cabecalho-sub-titulo">Desenvolvedor</p>
+        <p class="cabecalho-sub-titulo">Analista de BI Júnior | SQL • Power BI • DAX • Python | São Paulo</p>
+        <p class="cabecalho-detalhe">Estagiário de Suporte a BI na FiberHome • ADS no Senac • 2 anos em dados e BI</p>
     </main>
 
     <section id="sobre" class="sobre">
         <h2 class="sobre-titulo">Sobre mim</h2>
         <div class="sobre-caixa">
             <p class="sobre-paragrafo">
-               Desenvolvedor Web apaixonado por transformar linhas de código em soluções que resolvem problemas reais. Atualmente cursando Análise e Desenvolvimento de Sistemas (ADS), possuo foco prático em <br> desenvolvimento Full Stack.Minha base técnica inclui HTML, CSS e JavaScript para interfaces responsivas,<br> integradas a Python e MySQL no back-end para automações e gestão de dados.<br> Sou movido por desafios e estou constantemente criando projetos próprios para evoluir minha lógica e stack tecnológica.
-
+                Sou estagiário de Suporte a BI na FiberHome e estudante de Análise e Desenvolvimento de Sistemas (ADS) no Senac EAD, com 2 anos de experiência em dados e BI com SQL e Power BI.
+                <br><br>
+                Trabalho do dado bruto até a decisão: organizo bases, valido informações, modelo dados e construo dashboards e KPIs em Power BI com DAX — do SQL e Python no ETL até a visualização executiva.
+                <br><br>
+                Minha bagagem comercial virou diferencial: antes de entrar em BI, aprendi a olhar para o dado perguntando o que ele muda no negócio, não só como ele fica no gráfico.
+                <br><br>
+                Hoje meu projeto principal é um dashboard executivo com o dataset Olist (cerca de 100 mil pedidos, 2016–2018), em PostgreSQL + Power BI, para responder onde se perdem receita e satisfação com frete alto e atraso.
+                <br><br>
+                Busco efetivação como Analista de BI Júnior em São Paulo.
             </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Projetos</h2>
+        <div class="projetos-caixa">
+            <article class="projetos-card projetos-card-destaque">
+                <div class="projetos-conteudo">
+                    <span class="projeto-status">Em construção</span>
+                    <h3>Dashboard Executivo — Olist E-commerce</h3>
+                    <p class="projeto-stack">PostgreSQL • Power BI • DAX • SQL • Python</p>
+                    <p class="paragrafo-projeto">
+                        Dashboard executivo de e-commerce com o dataset Olist: cerca de 100 mil pedidos entre 2016 e 2018, em 9 tabelas (pedidos, itens, pagamentos, avaliações, produtos e vendedores).
+                    </p>
+                    <p class="paragrafo-projeto">
+                        <strong>Pergunta-guia:</strong> onde se perdem receita e satisfação com frete alto e atraso?
+                    </p>
+                    <p class="paragrafo-projeto">
+                        <strong>KPIs da página única:</strong> Receita, Pedidos entregues, Ticket médio, % de entregas atrasadas e Nota média.
+                    </p>
+                    <p class="paragrafo-projeto">
+                        <strong>Decisão documentada:</strong> receita contada só de pedidos entregues. Pedido cancelado não gerou receita — e deixar isso explícito é parte da análise, não um detalhe.
+                    </p>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projetos-conteudo">
+                    <h3>Aplicativo para Gerenciamento de Clientes</h3>
+                    <p class="projeto-stack">React Native • Firebase</p>
+                    <p class="paragrafo-projeto">
+                        Aplicativo mobile para centralizar cadastro, agendamento, contratos e histórico de atendimentos de um profissional autônomo.
+                    </p>
+                    <p class="paragrafo-projeto">
+                        <a class="projeto-link" href="https://kawanfreelancer.netlify.app/" target="_blank" rel="noopener">Ver projeto →</a>
+                    </p>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projetos-conteudo">
+                    <h3>Outros projetos web</h3>
+                    <p class="projeto-stack">HTML • CSS • JavaScript • Python • MySQL</p>
+                    <p class="paragrafo-projeto">
+                        Projetos de desenvolvimento web que formam minha base técnica. Hoje estão em segundo plano: meu foco atual é BI e dados.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+        <h2 class="projetos-titulo">Habilidades</h2>
+        <div class="sobre-caixa">
+            <ul class="habilidades-lista">
+                <li class="habilidade-destaque">Power BI</li>
+                <li class="habilidade-destaque">SQL</li>
+                <li class="habilidade-destaque">DAX</li>
+                <li>Excel</li>
+                <li>Python</li>
+                <li>ETL</li>
+                <li>Modelagem de dados</li>
+                <li>Data warehouse</li>
+                <li>Análise de dados</li>
+                <li>Inteligência de negócios (BI)</li>
+                <li>Dashboards</li>
+                <li>Gestão de dados</li>
+                <li>Banco de dados</li>
+                <li>Microsoft Power Query</li>
+                <li>Ciência de dados</li>
+                <li>Inteligência artificial</li>
+                <li>Automação</li>
+                <li>Microsoft PowerApps</li>
+                <li>Análise de negócios</li>
+                <li>Habilidades analíticas</li>
+                <li>Resolução de problemas</li>
+            </ul>
+            <p class="habilidades-nota">As mesmas 21 habilidades do meu LinkedIn, na mesma ordem.</p>
         </div>
     </section>
 
@@ -45,6 +141,12 @@
     <p>Me chame em qualquer rede ↓</p>
 
     <div class="contact-icons">
+
+        <a href="https://www.linkedin.com/in/kawanpedro" target="_blank" class="icon-link">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                <path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.71h.05c.53-.96 1.84-1.97 3.79-1.97 4.06 0 4.81 2.67 4.81 6.14V21h-4v-5.28c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.38-2.03 2.79V21h-4V9Z"/>
+            </svg>
+        </a>
 
         <a href="https://wa.me/5511978282510?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20portf%C3%B3lio!" target="_blank" class="icon-link">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
@@ -58,15 +160,13 @@
             </svg>
         </a>
 
-        <a href="https://www.linkedin.com/in/kawanpedro" target="_blank" class="icon-link">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
-                <path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.71h.05c.53-.96 1.84-1.97 3.79-1.97 4.06 0 4.81 2.67 4.81 6.14V21h-4v-5.28c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.38-2.03 2.79V21h-4V9Z"/>
-            </svg>
-        </a>
-
     </div>
+    <p class="contato-linkedin">LinkedIn: <a class="projeto-link" href="https://www.linkedin.com/in/kawanpedro" target="_blank" rel="noopener">linkedin.com/in/kawanpedro</a></p>
 </section>
 
 </body>
 
 </html>
+
+
+Lembrete rápido: esse HTML usa as classes novas que já estão no styles.css que te entreguei — cabecalho-detalhe, projetos-card-destaque, projeto-status, projeto-stack, projeto-link, habilidades-lista, habilidade-destaque e contato-linkedin. Se colar só o HTML sem trocar o CSS, as seções novas vão aparecer sem o estilo.
